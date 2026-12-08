@@ -1,6 +1,6 @@
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=58A6FF&background=00000000&vCenter=true&width=620&lines=Software+Engineer+%7C+4%2B+anos;React+%C2%B7+React+Native+%C2%B7+Vue+%C2%B7+TypeScript;Do+planejamento+ao+deploy+%F0%9F%9A%80)](https://git.io/typing-svg)
 
-Software Engineer na [Penso Tecnologia](https://www.penso.com.br), onde lidero a arquitetura e entrega full stack de um dos principais produtos da empresa — do design de componentes ao deploy em produção.
+Software Engineer na [Penso Tecnologia](https://www.penso.com.br), onde lidero a arquitetura e entrega full stack de um dos principais produtos da empresa, do design de componentes ao deploy em produção.
 
 Construo e mantenho interfaces web com **React** e **Vue**, sou responsável pelos **apps mobile** da companhia com **React Native** (publicação em App Store e Google Play), e integro com APIs em **Node.js**, **NestJS** e **Laravel**.
 
