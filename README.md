@@ -16,16 +16,13 @@ Construo e mantenho interfaces web com **React** e **Vue**, sou responsável pel
     <img alt="NestJS" height="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nestjs/nestjs-original.svg"/>
     <img alt="Laravel" height="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/laravel/laravel-original.svg"/>
 </p>
-
-<br/>
-
+ 
 <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/matheuscassioli/matheuscassioli/output/github-snake-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/matheuscassioli/matheuscassioli/output/github-snake.svg" />
     <img alt="Snake animation" src="https://raw.githubusercontent.com/matheuscassioli/matheuscassioli/output/github-snake.svg" />
 </picture>
-
-<br/>
+ 
 
 [![LinkedIn](https://img.shields.io/badge/-matheuscss-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/matheuscss/)
  
