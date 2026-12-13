@@ -18,11 +18,8 @@ Construo e mantenho interfaces web com **React** e **Vue**, sou responsável pel
 </p>
  
 <div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/matheuscassioli/matheuscassioli/output/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/matheuscassioli/matheuscassioli/output/github-snake.svg" />
-    <img alt="Snake animation" src="https://raw.githubusercontent.com/matheuscassioli/matheuscassioli/output/github-snake.svg" width="100%" />
-  </picture>
+  <img height="160" src="https://github-readme-stats.vercel.app/api?username=matheuscassioli&show_icons=true&theme=tokyonight&hide_border=true&bg_color=00000000&title_color=58A6FF&icon_color=58A6FF&text_color=C9D1D9&count_private=true" />
+  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=matheuscassioli&layout=compact&theme=tokyonight&hide_border=true&bg_color=00000000&title_color=58A6FF&text_color=C9D1D9&langs_count=6" />
 </div>
  
 
