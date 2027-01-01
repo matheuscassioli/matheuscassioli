@@ -1,6 +1,6 @@
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=58A6FF&background=00000000&vCenter=true&width=620&lines=Software+Engineer+%7C+4%2B+anos;React+%C2%B7+React+Native+%C2%B7+TypeScript+%C2%B7+Node+%C2%B7+Laravel;Do+componente+ao+deploy)](https://git.io/typing-svg)
 
-Software Engineer na [Penso Tecnologia](https://www.penso.com.br). Comecei no front-end e hoje atuo ponta a ponta: do componente à API, do pipeline ao app publicado nas lojas.
+Comecei no front-end e hoje atuo ponta a ponta: do componente à API, do pipeline ao app publicado nas lojas.
 
 Trabalho em produtos que precisam crescer sem perder a forma. Isso passa por uma arquitetura que aguenta novos módulos, perfis de acesso com permissões granulares, white-label, vários idiomas e modo escuro, tudo sustentado por testes automatizados e por um pipeline em paralelo que mantém a entrega rápida e segura.
 
